@@ -1,0 +1,22 @@
+{
+  "name": "twitter-bot",
+  "version": "1.0.0",
+  "description": "my personal twitter bot :)",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "twitter-bot"
+  },
+  "license": "ISC",
+  "author": "Israel-Ijejeme",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "node-cron": "^4.2.1",
+    "twitter-api-v2": "^1.29.0"
+  }
+}
